@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        h2{
+            color:palevioletred;
+        }
+       li::marker{
+            content:"➞";
+        }
+    </style>
+</head>
+<body>
+    <form>
+        <fieldset>
+            <table>
+                <tr>
+                    <td>
+                    <img src="data:image/png;base64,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" width="100" height="100" />
+                    </td>
+                    <td>
+                        <h3>Name:Prakruti</h3>
+                        <h3>Phone:6362498784</h3></td>
+                    </tr>
+                        </table>
+                        <hr>
+                        <table>
+                            <tr>
+                                <td>
+                                    <h2><u>Acadamics:</u></h2></td>
+                                </tr>
+                                <tr>
+                                    <td>
+                                        <pre>* BE-Bheemanna Khandre Institute of Technology, Bhalki (2022-2026)</pre>
+                                        <pre>* PUC-Nirmala Creative Studies,Bhalki (2020-2022)</pre>
+                                        <pre>* SSLC-Priyadarshi Ashok High School,Kurubakhelagi (2020)</pre>
+                                    </td>
+                            </tr>
+                                      </table>
+                                      <hr>
+                                      <table>
+                                        <tr>
+                                            <td>
+                                                <h2><u>Skills:</u></h2>
+
+                                            </td>
+                                            </tr>
+                                            <tr>
+                                            <td><ul>
+                                                <li> C</li>
+                                                <li> Java</li>
+                                                <li> HTML</li>
+                                                <li> CSS</li>
+                                                </ul></td>
+                                                </tr>
+                                                </table>
+                                                <hr>
+                                                <table>
+                                                    <tr>
+                                                        <td>
+                                                            <h2><u>Projects:</u></h2>
+                                                        </td>
+                                                        </tr>
+                                                        <tr>
+                                                            <td><dl>
+                                                                <dt><h5>1.Unlocking Stock Market Potential: Machine Learning Prediction for NIFTY50’s Most Profitable Companies:</h5></dt>
+                                                                <dd>In this project, we developed a machine learning model to predict the stock prices of the most profitable companies in the NIFTY50 index. We collected historical stock data, performed feature engineering, and trained various machine learning algorithms to forecast future stock prices. The model's performance was evaluated using metrics such as Mean Absolute Error (MAE) and R-squared, demonstrating its effectiveness in predicting stock market trends.</dd>
+                                                                <dt><h5>2.Photography Portfolio:</h5></dt>
+                                                                <dd>As a passionate photographer, I have created a diverse portfolio showcasing my work in various genres, including landscape, portrait, and street photography. My portfolio highlights my ability to capture compelling images that tell stories and evoke emotions. I have also experimented with different techniques and styles to continuously improve my craft.</dd>
+                                                                    </dl></td>
+                                                                    </tr>
+                                                                    </table>
+                                                                    <hr>
+                                                                    <table>
+                                                                        <tr>
+                                                                            <td>
+                                                                                <h2>About Myself:</h2></td>
+                                                                            </tr>
+                                                                            <tr>
+                                                                                <td><a href="w.w.w.linkedin.com/in/prakrutimathapati">LinkedIn</a></td>
+                                                                                <td><a href="w.w.w.github.com/prakrutimathapati">GitHub</a></td>
+                                                                                </tr>
+
+                                      
+
+
+    
+        
+       
+    
+</body>
+</html>
